@@ -1,0 +1,16 @@
+﻿.venv/
+.idea/
+__pycache__/
+*.pyc
+.env
+阿里/
+.claude/
+user_prefs.json
+.DS_Store
+generate_interview_doc.py
+generate_resume.py
+Self-Agent_面试准备手册.docx
+一面八股文高频考点.md
+项目简历.md
+temp_images/
+extracted_pages/
